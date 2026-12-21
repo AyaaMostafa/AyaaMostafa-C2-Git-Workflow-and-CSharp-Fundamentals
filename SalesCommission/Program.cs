@@ -7,7 +7,7 @@
 
 string empName = "Mona Adel";
 decimal basicSalary = 8000m;
-decimal grossSale = 210000m;
+decimal grossSale = -210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
@@ -61,3 +61,27 @@ decimal originalCommission = netSales * commissionRate;
 Console.WriteLine($"Target Achievement: {targetAchievement:N2}%");
 Console.WriteLine($"Commission Rate: {commissionRate:P0}");
 Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
+
+
+
+decimal returnRate = 0m;
+
+
+if (grossSale>0)
+    returnRate = returnedProducts / grossSale;
+
+decimal commissionDeduction;
+if (returnRate > 10)
+{
+    commissionDeduction = originalCommission * 0.50m;
+}
+else
+{
+    commissionDeduction = 0m;
+}
+
+decimal finalCommission = originalCommission - commissionDeduction;
+
+Console.WriteLine($"Return Rate: {returnRate:N2}%");
+Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
+Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
