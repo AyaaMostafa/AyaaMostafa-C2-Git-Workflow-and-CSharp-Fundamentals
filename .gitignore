@@ -1,13 +1,6 @@
-# Visual Studio
+bin/
+obj/
 .vs/
-*.suo
 *.user
-*.userosscache
-*.sln.docstates
-
-# Build results
-[Bb]in/
-[Oo]bj/
-
-# NuGet
-*.nupkg
+*.suo
+.idea/
