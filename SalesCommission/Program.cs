@@ -41,7 +41,7 @@ if (returnedProducts > grossSale)
 }
 //Calculate Net Sales
 decimal netSales = grossSale - returnedProducts;
-Console.WriteLine($"Net Sales: {netSales:N2} EGP");
+//Console.WriteLine($"Net Sales: {netSales:N2} EGP");
 
 
 decimal targetAchievement = (netSales / monthlyTarget) * 100;
@@ -58,9 +58,9 @@ else
  
 decimal originalCommission = netSales * commissionRate;
 
-Console.WriteLine($"Target Achievement: {targetAchievement:N2}%");
-Console.WriteLine($"Commission Rate: {commissionRate:P0}");
-Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
+//Console.WriteLine($"Target Achievement: {targetAchievement:N2}%");
+//Console.WriteLine($"Commission Rate: {commissionRate:P0}");
+//Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
 
 
 
@@ -82,6 +82,31 @@ else
 
 decimal finalCommission = originalCommission - commissionDeduction;
 
-Console.WriteLine($"Return Rate: {returnRate:N2}%");
-Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
-Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
+//Console.WriteLine($"Return Rate: {returnRate:N2}%");
+//Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
+//Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
+
+Console.WriteLine("==================================================");
+Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
+Console.WriteLine("==================================================");
+
+Console.WriteLine($"Employee Name : {empName}");
+Console.WriteLine($"Basic Salary  : {basicSalary:N2} EGP");
+
+Console.WriteLine("--------------------------------------------------");
+
+Console.WriteLine($"Gross Sales       : {grossSale:N2} EGP");
+Console.WriteLine($"Returned Products : {returnedProducts:N2} EGP");
+Console.WriteLine($"Net Sales         : {netSales:N2} EGP");
+Console.WriteLine($"Monthly Target    : {monthlyTarget:N2} EGP");
+Console.WriteLine($"Target Achievement: {targetAchievement:N2}%");
+Console.WriteLine($"Return Rate       : {returnRate:N2}%");
+
+Console.WriteLine("--------------------------------------------------");
+
+Console.WriteLine($"Commission Rate      : {commissionRate:P0}");
+Console.WriteLine($"Original Commission  : {originalCommission:N2} EGP");
+Console.WriteLine($"Commission Deduction : {commissionDeduction:N2} EGP");
+Console.WriteLine($"Final Commission     : {finalCommission:N2} EGP");
+
+Console.WriteLine("==================================================");
