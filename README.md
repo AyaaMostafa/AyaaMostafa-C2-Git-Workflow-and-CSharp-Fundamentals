@@ -5,15 +5,30 @@ Assignment repo for assignment/1-16 ([C2] Git Workflow and CSharp Fundamentals)
 
 A C# console application that calculates monthly sales commissions and bonuses for retail sales representatives.
 
+## Technologies
+
+C#
+
+.NET
+
+Git & GitHub
+
+Features
+
+Calculate net sales and target achievement.
+
+Calculate commission based on performance.
+
+Apply return penalties.
+
+Calculate performance bonuses.
+
+Display final compensation and performance status.
+
+Validate sales data and handle zero sales.
+
 ## How to Run
 
-```bash
-cd SalesCommission
-dotnet run
-```
+Make sure you have the .NET SDK installed, then run:
 
-## Technology
-
-- C#
-- .NET 10
-- Console Application
+dotnet run --project SalesCommission
