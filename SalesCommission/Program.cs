@@ -87,7 +87,7 @@ decimal performanceBonus = 0m;
 
 if (targetAchievement >= 150 && returnRate <= 5)
 {
-    performanceBonus = 2000m;
+    performanceBonus = 3000m;
 }
 decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
