@@ -7,7 +7,7 @@
 
 string empName = "Mona Adel";
 decimal basicSalary = 8000m;
-decimal grossSale = 210000m;
+decimal grossSale = -210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
