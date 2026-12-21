@@ -95,7 +95,7 @@ decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 //Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
 
 Console.WriteLine("==================================================");
-Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
+Console.WriteLine("SALES COMMISSION REPORT");
 Console.WriteLine("==================================================");
 
 Console.WriteLine($"Employee Name : {empName}");
