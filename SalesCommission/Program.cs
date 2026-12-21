@@ -11,34 +11,40 @@ decimal grossSale = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
-//Validation 
+
+// Validation
 
 if (basicSalary < 0)
 {
-    Console.WriteLine("Basic Salary cannot be negative");
+    Console.WriteLine("Error: Basic salary cannot be negative.");
     return;
 }
+
 if (grossSale < 0)
 {
-    Console.WriteLine("Gross Sale cannot be negative");
+    Console.WriteLine("Error: Gross sales cannot be negative.");
     return;
 }
+
 if (returnedProducts < 0)
 {
-    Console.WriteLine("Returned Products cannot be negative");
-    return;
-}
-if (monthlyTarget <= 0)
-{
-    Console.WriteLine("Monthly Target cannot be negative");
+    Console.WriteLine("Error: Returned products value cannot be negative.");
     return;
 }
 
 if (returnedProducts > grossSale)
 {
-    Console.WriteLine("Returned Products cannot be greater than Gross Sale");
+    Console.WriteLine("Error: Returned products value cannot exceed gross sales.");
     return;
 }
+
+if (monthlyTarget <= 0)
+{
+    Console.WriteLine("Error: Monthly target must be greater than zero.");
+    return;
+}
+
+
 //Calculate Net Sales
 decimal netSales = grossSale - returnedProducts;
 //Console.WriteLine($"Net Sales: {netSales:N2} EGP");
@@ -106,7 +112,7 @@ else
 //Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
 
 Console.WriteLine("==================================================");
-Console.WriteLine("SALES COMMISSION REPORT");
+Console.WriteLine("MONTHLY SALES COMPENSATION REPORT"); 
 Console.WriteLine("==================================================");
 
 Console.WriteLine($"Employee Name : {empName}");
